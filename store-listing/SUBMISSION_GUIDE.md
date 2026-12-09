@@ -146,7 +146,7 @@ Do this twice, once per app: **Home → Create app**.
 
 | | Dashface | Dashface data |
 |---|---|---|
-| App name | Dashface Watch Face | Dashface Data – Complications |
+| App name | Dashface: Wear OS Watch Face | Dashface Data – Complications |
 | Default language | English (United States) | English (United States) |
 | App or game / Free or paid | App / Free | App / Free |
 

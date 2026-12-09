@@ -1,1 +1,1 @@
-Next meetings, a stress estimate and skin temperature for your watch face.
+Wear OS complications: next meeting, stress estimate and skin temperature.

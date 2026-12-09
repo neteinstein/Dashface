@@ -18,7 +18,7 @@ If the code changes, update these answers.
 
 | Field | Dashface | Dashface data |
 |---|---|---|
-| App name | Dashface Watch Face | Dashface Data – Complications |
+| App name | Dashface: Wear OS Watch Face | Dashface Data – Complications |
 | Default language | English (United States) – en-US | English (United States) – en-US |
 | App or game | App | App |
 | Free or paid | Free | Free |

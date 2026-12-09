@@ -1,16 +1,17 @@
-Dashface data is the free companion for the Dashface watch face on Wear OS. It adds four complications to your watch:
+Dashface data adds Wear OS complications for your next meetings, a stress estimate and your skin temperature. It is the free companion for the Dashface watch face, and its complications also work on other watch faces. It adds four complications to your watch:
 
 • Next meeting: the next event from the calendar synced to your watch, "Now" while it runs, or "No more meetings today"
 • Following meeting: the event after that
 • Stress (heart-rate estimate): how far your heart rate is above your usual resting rate, from 0 to 100
 • Skin temperature: your wrist skin temperature in °C or °F, on watches with a skin temperature sensor
 
-They are made for Dashface, and also work as complications on other watch faces that accept long text, short text or ranged values.
+They are made for Dashface, and also work on other watch faces that accept long text, short text or ranged values: a calendar complication for your next meeting, a stress complication and a skin temperature complication for any compatible face.
 
 HOW TO USE IT
 1. Install Dashface data and the Dashface watch face on your watch.
 2. Pick Dashface as your watch face. Its meeting rows, stress bar and thermometer use these complications.
 3. Tap a row or bar that says "Tap" to allow access. You can also open Dashface data from the app list to see and grant everything in one place.
+On another watch face, long-press it, tap Customize, pick a complication slot and choose Next meeting, Following meeting, Stress or Skin temperature from Dashface data.
 
 EASY ON THE BATTERY
 • Meetings: the whole day is handed to the watch at once, and the watch switches rows when meetings start and end. The app never wakes on a timer for them.
@@ -34,4 +35,4 @@ Wear OS 5 or later. Skin temperature needs a watch with a skin temperature senso
 
 The stress estimate and skin temperature are wellness hints, not medical measurements. Exercise raises the stress estimate too. Dashface data is not a medical device and does not diagnose, treat or prevent any condition.
 
-Dashface is open source: github.com/neteinstein/Dashface
+Dashface and its Wear OS complications are open source: github.com/neteinstein/Dashface
