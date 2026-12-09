@@ -1,8 +1,8 @@
-Your day at a glance, on your wrist.
+Dashface is a digital Wear OS watch face that puts your day on your wrist: the weather, your next meetings, steps, heart rate, stress, battery and skin temperature, on one battery-friendly screen.
 
-Dashface is a battery-friendly watch face for Wear OS. Battery, steps, stress and heart rate hug the edge of the screen. The center shows the weather for the rest of the day, the time, your next meetings and your skin temperature.
+Battery, steps, stress and heart rate hug the edge of the screen. The center shows the weather for the rest of the day, the time, your next calendar meetings and your skin temperature. It is a health watch face, a calendar watch face and a weather watch face in one, made with the Watch Face Format for Wear OS 5 and later.
 
-WHAT IT SHOWS
+WHAT THE WATCH FACE SHOWS
 • Battery: 10 bars that light up as it charges
 • Steps: a trail of footprints that lights up as you walk toward your daily goal
 • Stress: a bar as long as your stress level, green, yellow, red or dark red as it rises
@@ -35,8 +35,8 @@ PRIVATE BY DESIGN
 • It asks only for what it uses, and only when you tap
 
 REQUIREMENTS
-Wear OS 5 or later. The skin temperature thermometer needs a watch with a skin temperature sensor. Weather comes from your watch's own weather service.
+A watch running Wear OS 5 or later, such as Pixel Watch and Galaxy Watch models with Wear OS 5. The skin temperature thermometer needs a watch with a skin temperature sensor. Weather comes from your watch's own weather service.
 
 Stress and skin temperature are wellness hints, not medical measurements. Dashface is not a medical device and does not diagnose, treat or prevent any condition.
 
-Dashface is open source: github.com/neteinstein/Dashface
+Dashface is an open source Wear OS watch face: github.com/neteinstein/Dashface
